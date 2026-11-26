@@ -1,7 +1,7 @@
 {
  "app": "gesvia",
  "version": "2.0",
- "exportado": "2026-11-26T12:08:31.192Z",
+ "exportado": "2026-11-26T12:15:47.320Z",
  "datos": {
   "roads": [
    {
@@ -7407,7 +7407,7 @@
     ]
    }
   ],
-  "seq": 997,
+  "seq": 998,
   "ajustes": {
    "sector": "ZONA 2"
   },
@@ -11965,6 +11965,15 @@
      "id": "x995",
      "elem": "Bionda margen derecho",
      "valor": 2052,
+     "unidad": "m",
+     "nota": "",
+     "actFecha": "",
+     "actNota": ""
+    },
+    {
+     "id": "x997",
+     "elem": "Bionda margen izquierdo",
+     "valor": 2310,
      "unidad": "m",
      "nota": "",
      "actFecha": "",
